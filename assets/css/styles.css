@@ -1,0 +1,177 @@
+:root {
+  --maincolor: #060606;
+  --secondarycolor: #ffffff;
+  --tertiarycolor: #ff0000;
+  --fourthcolor: #000591;
+  --fifthcolor: #616161;
+  --sixthcolor: #ff9900;
+  --seventhcolor: #def6ff;
+  --eighthcolor: #8e8e8e;
+  --ninthcolor: #ffbc70;
+  --tenthcolor: #ffeaad;
+  --eleventhcolor: #bbdcff;
+  --twelfthcolor: #a1f1ff;
+  --thirteenthcolor: #ffd68a;
+  --fourteenthcolor: #ebebeb;
+}
+
+* {
+  font-size: 32px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.main-title {
+  text-align: center;
+  font-family: "Redaction 35", Georgia;
+  font-size: 2.5rem;
+  color: var(--maincolor);
+}
+
+html {
+  background: var(--fifthcolor);
+}
+
+body {
+  border: 1px solid var(--maincolor);
+  border-radius: 15px;
+  margin: 1.25rem;
+  padding: 0.5rem 0.55rem 0.8rem 0.55rem;
+  background-color: var(--secondarycolor);
+  box-shadow: 0px 0px 10px var(--secondarycolor);
+}
+
+#informing-text {
+  text-align: center;
+  font-family: "Redaction 35", Georgia;
+  font-size: 1rem;
+  color: var(--maincolor);
+  padding: 0.5rem;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 2px solid var(--maincolor);
+  margin: 0 10% 2.5% 10%;
+  padding: 5px;
+  border-radius: 15px;
+  height: 55vh;
+  background-color: var(--fourteenthcolor);
+}
+
+#display {
+  font-family: "Redaction 35", serif;
+  font-size: 1.5rem;
+  grid-column: span 4;
+  margin: 20px 20px 30px 20px;
+  padding: 10px 60px 10px 25px;
+  text-align: right;
+  border-radius: 5px;
+  box-shadow: inset 0px 0px 10px var(--maincolor);
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.number {
+  background-color: var(--maincolor);
+  color: var(--secondarycolor);
+  border-radius: 15px;
+  padding: 5px 30px 5px 30px;
+  font-family: "Redaction 35", serif;
+  margin: 5px;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.symbols, .symbols1 {
+  background-color: var(--sixthcolor);
+  color: var(--secondarycolor);
+  border-radius: 15px;
+  padding: 5px 30px 5px 30px;
+  font-family: "Redaction 35", serif;
+  margin: 5px;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.other-buttons1, .other-buttons2, .other-buttons3  {
+  background-color: var(--seventhcolor);
+  margin: 5px;
+  padding: 5px 30px 5px 30px;
+  border-radius: 15px;
+  font-family: "Redaction 35", serif;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.number:hover {
+  background-color: var(--eighthcolor);
+  transition: ease 0.1s;
+  border: none;
+  cursor: pointer;
+}
+
+.number:active {
+  background-color: var(--fifthcolor);
+  transition: ease 0.15s;
+  border: none;
+}
+
+.symbols:hover, .symbols1:hover {
+  background-color: var(--ninthcolor);
+  transition: 0.1s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.symbols:active, .symbols1:active {
+  background-color: var(--thirteenthcolor);
+  transition: ease 0.15s;
+  border: none;
+}
+
+.other-buttons1:hover, .other-buttons2:hover, .other-buttons3:hover {
+  background-color: var(--eleventhcolor);
+  transition: ease 0.1s;
+  border: none;
+  cursor: pointer;
+}
+
+.other-buttons1:active, .other-buttons2:active, .other-buttons3:active {
+  background-color: var(--twelfthcolor);
+  transition: ease 0.15s;
+  border: none;
+}
+
+@media (min-width: 1382px) {
+  .calculator {
+    max-width: 1500px;
+    height: 75vh;
+    margin: 0 10% 0 12.5%;
+  }
+  .other-buttons {
+    font-size: 2rem;
+  }
+  .number {
+    font-size: 2rem;
+  }
+  .symbols {
+    font-size: 2rem;
+  }
+  #display {
+    height: 10vh;
+  }
+  #informing-text {
+    text-align: center;
+    font-size: 1.25rem;
+  }
+  .main-title {
+    font-size: 3rem;
+  }
+}
