@@ -63,6 +63,6 @@ Thanks for checking out my project!
 
 Here are some images displaying what the website currently looks like!
 
-<img width="643" height="744" alt="Screenshot 2026-11-30 at 8 20 20 PM" src="https://github.com/user-attachments/assets/b9fae1f2-16c1-47f4-bde1-17eb2ab4363a" />
+<img width="628" height="739" alt="Screenshot 2026-11-30 at 8 21 14 PM" src="https://github.com/user-attachments/assets/ba41726f-6806-46af-be70-7aa1e1f5d402" />
 
 <img width="507" height="435" alt="Screenshot 2026-11-30 at 8 19 45 PM" src="https://github.com/user-attachments/assets/cf5f2d46-39e1-4bab-a9d9-561703d318f9" />
